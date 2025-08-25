@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>コアラ日本語 | あいさつ30</title>
+  <link rel="icon" type="image/png" href="images/koala.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <img class="logo" src="images/koala.png" alt="Koala" />
+    <h1>コアラ日本語｜あいさつ30</h1>
+    <p>英語→日本語の4択クイズ。音声＆効果音つき。</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-screen="home">ホーム</button>
+    <button class="tab" data-screen="quiz">クイズ</button>
+    <button class="tab" data-screen="scores">成績</button>
+    <button class="tab" data-screen="settings">設定</button>
+  </nav>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="menu">
+        <button id="startBtn" class="primary">▶ クイズを始める</button>
+        <button id="scoresBtn">📊 成績を見る</button>
+        <button id="settingsBtn">⚙ 設定</button>
+        <button id="enableAudioBtn">🔊 音を有効にする</button>
+      </div>
+    </section>
+
+    <section id="quiz" class="screen">
+      <div class="quizbar">
+        <div>進捗: <b id="progress">0/30</b></div>
+        <div>正解: <b id="correctCount">0</b></div>
+        <div class="row small">速度 <input id="rate" type="range" min="0.6" max="1.2" step="0.05" value="0.95"> <span id="rateVal">0.95</span></div>
+      </div>
+      <div class="card">
+        <div id="questionText" class="question">Loading…</div>
+        <div id="reading" class="reading"></div>
+      </div>
+      <div id="choices" class="choices"></div>
+      <div class="quiz-actions">
+        <button id="nextBtn">次へ ▶</button>
+        <button id="quitBtn" class="ghost">終了</button>
+      </div>
+    </section>
+
+    <section id="scores" class="screen">
+      <h2>成績</h2>
+      <ul id="scoreList" class="list"></ul>
+      <div class="row">
+        <button id="clearScores" class="ghost">履歴をクリア</button>
+        <button class="primary" data-screen="home">ホームへ</button>
+      </div>
+    </section>
+
+    <section id="settings" class="screen">
+      <h2>設定</h2>
+      <label><input type="checkbox" id="ttsToggle" checked> 読み上げ（TTS）</label>
+      <label><input type="checkbox" id="sfxToggle" checked> 効果音（ピンポン/ブブー）</label>
+      <p class="hint">音が出ない場合は「🔊 音を有効にする」をタップしてから開始してください。</p>
+      <button class="primary" data-screen="home">ホームへ</button>
+    </section>
+  </main>
+
+  <footer class="foot">© Koala Nihongo</footer>
+  <script src="app.js"></script>
+</body>
+</html>

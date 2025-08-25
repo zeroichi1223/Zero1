@@ -1,0 +1,122 @@
+[
+  {
+    "english": "Hello",
+    "japanese": "こんにちは"
+  },
+  {
+    "english": "Good morning",
+    "japanese": "おはよう"
+  },
+  {
+    "english": "Good afternoon",
+    "japanese": "こんにちは"
+  },
+  {
+    "english": "Good evening",
+    "japanese": "こんばんは"
+  },
+  {
+    "english": "Good night",
+    "japanese": "おやすみなさい"
+  },
+  {
+    "english": "Thank you",
+    "japanese": "ありがとう"
+  },
+  {
+    "english": "Thanks a lot",
+    "japanese": "どうもありがとう"
+  },
+  {
+    "english": "You’re welcome",
+    "japanese": "どういたしまして"
+  },
+  {
+    "english": "Please",
+    "japanese": "お願いします"
+  },
+  {
+    "english": "Excuse me",
+    "japanese": "すみません"
+  },
+  {
+    "english": "Sorry",
+    "japanese": "ごめんなさい"
+  },
+  {
+    "english": "Yes",
+    "japanese": "はい"
+  },
+  {
+    "english": "No",
+    "japanese": "いいえ"
+  },
+  {
+    "english": "See you",
+    "japanese": "またね"
+  },
+  {
+    "english": "See you tomorrow",
+    "japanese": "また明日"
+  },
+  {
+    "english": "Take care",
+    "japanese": "気をつけて"
+  },
+  {
+    "english": "Welcome",
+    "japanese": "いらっしゃいませ"
+  },
+  {
+    "english": "How are you?",
+    "japanese": "お元気ですか"
+  },
+  {
+    "english": "I’m fine",
+    "japanese": "元気です"
+  },
+  {
+    "english": "Long time no see",
+    "japanese": "お久しぶりです"
+  },
+  {
+    "english": "Good luck",
+    "japanese": "頑張って"
+  },
+  {
+    "english": "Congratulations",
+    "japanese": "おめでとう"
+  },
+  {
+    "english": "Happy birthday",
+    "japanese": "お誕生日おめでとう"
+  },
+  {
+    "english": "Nice to meet you",
+    "japanese": "はじめまして"
+  },
+  {
+    "english": "My name is …",
+    "japanese": "私の名前は…です"
+  },
+  {
+    "english": "See you later",
+    "japanese": "また後で"
+  },
+  {
+    "english": "I’m home",
+    "japanese": "ただいま"
+  },
+  {
+    "english": "Welcome back",
+    "japanese": "おかえり"
+  },
+  {
+    "english": "Let’s go",
+    "japanese": "行こう"
+  },
+  {
+    "english": "Good job",
+    "japanese": "お疲れさま"
+  }
+]
